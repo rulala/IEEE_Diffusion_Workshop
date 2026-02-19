@@ -1,0 +1,29 @@
+# data + generated outputs
+data/raw/
+data/processed/
+runs/
+outputs/
+
+# model checkpoints
+models/
+*.pth
+*.pt
+*.ckpt
+
+# local vector DB
+chroma_db/
+
+# secrets
+.env
+*.env
+
+# notebook noise
+.ipynb_checkpoints/
+
+# python cache
+__pycache__/
+*.pyc
+
+# venv
+.venv/
+venv/.DS_Store
